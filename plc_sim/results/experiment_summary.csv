@@ -1,0 +1,11 @@
+experiment,control_mode,target_kg,final_batch_kg,error_kg,error_pct,contamination_pct,batches_completed,final_fault,fault_trip_t_s,mutex_ok
+Gravel_S0_NAIVE,S0_NAIVE,500,652.68,152.68,30.54,0.0,1,OK,,True
+Gravel_S1_FIXED,S1_FIXED,500,459.38,-40.62,-8.12,0.0,1,OK,,True
+Gravel_S2_VISION_ADAPTIVE,S2_VISION_ADAPTIVE,500,493.49,-6.51,-1.3,0.0,1,OK,,True
+Sand_S0_NAIVE,S0_NAIVE,500,715.07,215.07,43.01,0.0,1,OK,,True
+Sand_S1_FIXED,S1_FIXED,500,521.81,21.81,4.36,0.0,1,OK,,True
+Sand_S2_VISION_ADAPTIVE,S2_VISION_ADAPTIVE,500,489.6,-10.4,-2.08,0.0,1,OK,,True
+Safety_Clip_32842c3f_Mixed,S2_VISION_ADAPTIVE,500,0.0,0.0,0.0,0.0,0,MIXED_MATERIAL,3.3,True
+Safety_MidFeed_Mixed_Inject,S2_VISION_ADAPTIVE,500,0.0,0.0,0.0,0.0,0,MIXED_MATERIAL,3.5,True
+Safety_Vision_Watchdog_Freeze,S2_VISION_ADAPTIVE,500,56.37,0.0,0.0,0.0,0,VISION_TIMEOUT,5.45,True
+Safety_Hard_EStop,S2_VISION_ADAPTIVE,500,0.0,0.0,0.0,0.0,0,ESTOP_ACTIVE,4.05,True

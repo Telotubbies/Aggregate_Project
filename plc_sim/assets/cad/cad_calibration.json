@@ -1,0 +1,697 @@
+{
+  "source_glb": "E:/03_Thesis/webservice/web/public/models/centrale-beton.glb",
+  "plant_size_m": [
+    24,
+    15.468,
+    11.633
+  ],
+  "scale_to_meters": 0.0006042600480914875,
+  "static_cad_files": [
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_255_191_0.obj",
+      "name": "plant_mat_255_191_0.obj",
+      "rgb": [
+        1,
+        0.75,
+        0
+      ],
+      "tris": 2327
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_255_149_149.obj",
+      "name": "plant_mat_255_149_149.obj",
+      "rgb": [
+        1,
+        0.583,
+        0.583
+      ],
+      "tris": 428
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_234_234_234.obj",
+      "name": "plant_mat_234_234_234.obj",
+      "rgb": [
+        0.917,
+        0.917,
+        0.917
+      ],
+      "tris": 3985
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_170_0_0.obj",
+      "name": "plant_mat_170_0_0.obj",
+      "rgb": [
+        0.667,
+        0,
+        0
+      ],
+      "tris": 96
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_255_255_0.obj",
+      "name": "plant_mat_255_255_0.obj",
+      "rgb": [
+        1,
+        1,
+        0
+      ],
+      "tris": 995
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_255_0_0.obj",
+      "name": "plant_mat_255_0_0.obj",
+      "rgb": [
+        1,
+        0,
+        0
+      ],
+      "tris": 958
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_170_149_0.obj",
+      "name": "plant_mat_170_149_0.obj",
+      "rgb": [
+        0.667,
+        0.583,
+        0
+      ],
+      "tris": 279
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_191_170_106.obj",
+      "name": "plant_mat_191_170_106.obj",
+      "rgb": [
+        0.75,
+        0.667,
+        0.417
+      ],
+      "tris": 56
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_255_234_234.obj",
+      "name": "plant_mat_255_234_234.obj",
+      "rgb": [
+        1,
+        0.917,
+        0.917
+      ],
+      "tris": 38
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_255_213_170.obj",
+      "name": "plant_mat_255_213_170.obj",
+      "rgb": [
+        1,
+        0.833,
+        0.667
+      ],
+      "tris": 11
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_255_234_213.obj",
+      "name": "plant_mat_255_234_213.obj",
+      "rgb": [
+        1,
+        0.917,
+        0.833
+      ],
+      "tris": 57
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_191_191_191.obj",
+      "name": "plant_mat_191_191_191.obj",
+      "rgb": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "tris": 569
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_191_191_213.obj",
+      "name": "plant_mat_191_191_213.obj",
+      "rgb": [
+        0.75,
+        0.75,
+        0.833
+      ],
+      "tris": 2767
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_255_255_234.obj",
+      "name": "plant_mat_255_255_234.obj",
+      "rgb": [
+        1,
+        1,
+        0.917
+      ],
+      "tris": 252
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_255_255_255.obj",
+      "name": "plant_mat_255_255_255.obj",
+      "rgb": [
+        1,
+        1,
+        1
+      ],
+      "tris": 3023
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_213_213_213.obj",
+      "name": "plant_mat_213_213_213.obj",
+      "rgb": [
+        0.833,
+        0.833,
+        0.833
+      ],
+      "tris": 2691
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_170_170_170.obj",
+      "name": "plant_mat_170_170_170.obj",
+      "rgb": [
+        0.667,
+        0.667,
+        0.667
+      ],
+      "tris": 495
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_128_128_128.obj",
+      "name": "plant_mat_128_128_128.obj",
+      "rgb": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "tris": 380
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_106_106_106.obj",
+      "name": "plant_mat_106_106_106.obj",
+      "rgb": [
+        0.417,
+        0.417,
+        0.417
+      ],
+      "tris": 1638
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_0_0_0.obj",
+      "name": "plant_mat_0_0_0.obj",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "tris": 165
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_191_234_191.obj",
+      "name": "plant_mat_191_234_191.obj",
+      "rgb": [
+        0.75,
+        0.917,
+        0.75
+      ],
+      "tris": 16
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_0_0_234.obj",
+      "name": "plant_mat_0_0_234.obj",
+      "rgb": [
+        0,
+        0,
+        0.917
+      ],
+      "tris": 48
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_0_234_234.obj",
+      "name": "plant_mat_0_234_234.obj",
+      "rgb": [
+        0,
+        0.917,
+        0.917
+      ],
+      "tris": 72
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_128_170_128.obj",
+      "name": "plant_mat_128_170_128.obj",
+      "rgb": [
+        0.5,
+        0.667,
+        0.5
+      ],
+      "tris": 167
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_149_149_234.obj",
+      "name": "plant_mat_149_149_234.obj",
+      "rgb": [
+        0.583,
+        0.583,
+        0.917
+      ],
+      "tris": 22
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_149_149_149.obj",
+      "name": "plant_mat_149_149_149.obj",
+      "rgb": [
+        0.583,
+        0.583,
+        0.583
+      ],
+      "tris": 206
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_128_128_213.obj",
+      "name": "plant_mat_128_128_213.obj",
+      "rgb": [
+        0.5,
+        0.5,
+        0.833
+      ],
+      "tris": 15
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_149_213_0.obj",
+      "name": "plant_mat_149_213_0.obj",
+      "rgb": [
+        0.583,
+        0.833,
+        0
+      ],
+      "tris": 11
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_255_234_85.obj",
+      "name": "plant_mat_255_234_85.obj",
+      "rgb": [
+        1,
+        0.917,
+        0.333
+      ],
+      "tris": 200
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_234_234_255.obj",
+      "name": "plant_mat_234_234_255.obj",
+      "rgb": [
+        0.917,
+        0.917,
+        1
+      ],
+      "tris": 36
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_191_191_170.obj",
+      "name": "plant_mat_191_191_170.obj",
+      "rgb": [
+        0.75,
+        0.75,
+        0.667
+      ],
+      "tris": 14
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_234_255_234.obj",
+      "name": "plant_mat_234_255_234.obj",
+      "rgb": [
+        0.917,
+        1,
+        0.917
+      ],
+      "tris": 614
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_106_213_213.obj",
+      "name": "plant_mat_106_213_213.obj",
+      "rgb": [
+        0.417,
+        0.833,
+        0.833
+      ],
+      "tris": 73
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_85_149_170.obj",
+      "name": "plant_mat_85_149_170.obj",
+      "rgb": [
+        0.333,
+        0.583,
+        0.667
+      ],
+      "tris": 37
+    },
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\plant_mat_43_234_255.obj",
+      "name": "plant_mat_43_234_255.obj",
+      "rgb": [
+        0.167,
+        0.917,
+        1
+      ],
+      "tris": 168
+    }
+  ],
+  "skip_cad_files": [
+    {
+      "file": "E:\\03_Thesis\\Aggregate_Project\\plc_sim\\assets\\cad\\skip_mat_255_255_0.obj",
+      "name": "skip_mat_255_255_0.obj",
+      "rgb": [
+        1,
+        1,
+        0
+      ],
+      "tris": 78
+    }
+  ],
+  "parts": {
+    "skip_hoist": {
+      "min": [
+        -2.844,
+        -0.337,
+        0
+      ],
+      "max": [
+        -1.736,
+        0.448,
+        0.497
+      ],
+      "center": [
+        -2.29,
+        0.055,
+        0.248
+      ],
+      "size": [
+        1.108,
+        0.785,
+        0.497
+      ],
+      "tris": 81
+    },
+    "mixer": {
+      "min": [
+        0.036,
+        -0.921,
+        4.217
+      ],
+      "max": [
+        2.8,
+        0.962,
+        6.121
+      ],
+      "center": [
+        1.418,
+        0.021,
+        5.169
+      ],
+      "size": [
+        2.765,
+        1.882,
+        1.904
+      ],
+      "tris": 13825
+    },
+    "weigh_hopper": {
+      "min": [
+        1.671,
+        -0.489,
+        5.388
+      ],
+      "max": [
+        2.758,
+        0.599,
+        6.691
+      ],
+      "center": [
+        2.215,
+        0.055,
+        6.039
+      ],
+      "size": [
+        1.088,
+        1.088,
+        1.303
+      ],
+      "tris": 17088
+    },
+    "aggregate_belt": {
+      "min": [
+        -9.889,
+        -0.395,
+        0.59
+      ],
+      "max": [
+        -3.088,
+        0.315,
+        1.861
+      ],
+      "center": [
+        -6.488,
+        -0.04,
+        1.225
+      ],
+      "size": [
+        6.801,
+        0.71,
+        1.272
+      ],
+      "tris": 181825
+    },
+    "aggregate_bin_4": {
+      "min": [
+        -10.562,
+        -7.416,
+        0.985
+      ],
+      "max": [
+        -7.567,
+        -4.186,
+        4.331
+      ],
+      "center": [
+        -9.064,
+        -5.801,
+        2.658
+      ],
+      "size": [
+        2.995,
+        3.23,
+        3.346
+      ],
+      "tris": 52730
+    },
+    "belt_conveyor_2": {
+      "min": [
+        -9.352,
+        -7.039,
+        1.231
+      ],
+      "max": [
+        -8.643,
+        -0.202,
+        1.732
+      ],
+      "center": [
+        -8.998,
+        -3.621,
+        1.482
+      ],
+      "size": [
+        0.71,
+        6.838,
+        0.501
+      ],
+      "tris": 181825
+    },
+    "aggregate_bin_3": {
+      "min": [
+        -10.562,
+        -4.289,
+        0.985
+      ],
+      "max": [
+        -7.567,
+        -1.059,
+        4.331
+      ],
+      "center": [
+        -9.064,
+        -2.674,
+        2.658
+      ],
+      "size": [
+        2.995,
+        3.23,
+        3.346
+      ],
+      "tris": 52730
+    },
+    "aggregate_bin_2": {
+      "min": [
+        -10.562,
+        1.121,
+        0.985
+      ],
+      "max": [
+        -7.567,
+        4.35,
+        4.331
+      ],
+      "center": [
+        -9.064,
+        2.736,
+        2.658
+      ],
+      "size": [
+        2.995,
+        3.23,
+        3.346
+      ],
+      "tris": 52730
+    },
+    "aggregate_bin_1": {
+      "min": [
+        -10.562,
+        4.248,
+        0.985
+      ],
+      "max": [
+        -7.567,
+        7.478,
+        4.331
+      ],
+      "center": [
+        -9.064,
+        5.863,
+        2.658
+      ],
+      "size": [
+        2.995,
+        3.23,
+        3.346
+      ],
+      "tris": 52730
+    },
+    "belt_conveyor_1": {
+      "min": [
+        -9.352,
+        0.263,
+        1.231
+      ],
+      "max": [
+        -8.643,
+        7.101,
+        1.732
+      ],
+      "center": [
+        -8.998,
+        3.682,
+        1.482
+      ],
+      "size": [
+        0.71,
+        6.838,
+        0.501
+      ],
+      "tris": 181825
+    },
+    "cement_silo_1": {
+      "min": [
+        4.824,
+        0.189,
+        0.985
+      ],
+      "max": [
+        7.241,
+        2.606,
+        11.633
+      ],
+      "center": [
+        6.032,
+        1.397,
+        6.309
+      ],
+      "size": [
+        2.417,
+        2.417,
+        10.648
+      ],
+      "tris": 12386
+    },
+    "cement_silo_2": {
+      "min": [
+        4.824,
+        -3.135,
+        0.985
+      ],
+      "max": [
+        7.241,
+        -0.718,
+        11.633
+      ],
+      "center": [
+        6.032,
+        -1.926,
+        6.309
+      ],
+      "size": [
+        2.417,
+        2.417,
+        10.648
+      ],
+      "tris": 12386
+    },
+    "cement_silo_3": {
+      "min": [
+        7.975,
+        0.189,
+        0.985
+      ],
+      "max": [
+        10.564,
+        3.259,
+        11.633
+      ],
+      "center": [
+        9.269,
+        1.724,
+        6.309
+      ],
+      "size": [
+        2.589,
+        3.07,
+        10.648
+      ],
+      "tris": 18534
+    },
+    "cement_silo_4": {
+      "min": [
+        8.147,
+        -3.135,
+        0.985
+      ],
+      "max": [
+        10.564,
+        -0.718,
+        11.633
+      ],
+      "center": [
+        9.356,
+        -1.926,
+        6.309
+      ],
+      "size": [
+        2.417,
+        2.417,
+        10.648
+      ],
+      "tris": 12386
+    }
+  }
+}

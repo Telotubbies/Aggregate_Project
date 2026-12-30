@@ -1,0 +1,131 @@
+# Exact `edge-bridge` tags.yaml for connecting Vissointan Digital Twin (E:\03_Thesis\webservice)
+# to the Aggregate Batching PLC (OpenPLC :502 or local Soft-PLC :5020) + CoppeliaSim 3D Physics.
+#
+# Usage with Vissointan edge-bridge:
+#   ADAPTER=modbus TAGS_CONFIG=E:\03_Thesis\Aggregate_Project\plc_sim\vissointan_modbus_map.yaml
+#   (change `port: 502` when pointing to OpenPLC Docker Runtime, or `5020` for local Soft-PLC)
+
+modbus:
+  host: 127.0.0.1
+  port: 5020
+  unit_id: 1
+  request_timeout_ms: 2000
+  tags:
+    # ── Digital Actuator Outputs (%QX0.0..%QX0.7 -> Coils 0..7) ─────────────
+    batch.agg.bin1.gate_open:
+      address: "%QX0.0"
+      type: coil
+      writable: false
+    batch.agg.bin2.gate_open:
+      address: "%QX0.1"
+      type: coil
+      writable: false
+    batch.agg.belt1.running:
+      address: "%QX0.2"
+      type: coil
+      writable: false
+    batch.agg.belt2.running:
+      address: "%QX0.2"
+      type: coil
+      writable: false
+    batch.agg.belt3.running:
+      address: "%QX0.3"
+      type: coil
+      writable: false
+    batch.agg.skip1.moving:
+      address: "%QX0.4"
+      type: coil
+      writable: false
+    batch.mix.mixer1.running:
+      address: "%QX0.5"
+      type: coil
+      writable: false
+    batch.plant.lamp_green:
+      address: "%QX0.6"
+      type: coil
+      writable: false
+    batch.plant.alarm_interlock:
+      address: "%QX0.7"
+      type: coil
+      writable: false
+
+    # ── Process Physics & Vision Telemetry (%MW0..%MW19 -> HR 1024..1043) ───
+    batch.vision.material_state:
+      address: 1024
+      type: holding_register
+      datatype: uint16
+      writable: false
+    batch.vision.confidence_pct:
+      address: 1025
+      type: holding_register
+      datatype: uint16
+      scale: 0.1
+      writable: false
+    batch.vision.heartbeat:
+      address: 1026
+      type: holding_register
+      datatype: uint16
+      writable: false
+    batch.agg.weigh1.weight_kg:
+      address: 1028
+      type: holding_register
+      datatype: uint16
+      writable: false
+    batch.cem.weigh1.weight_kg:
+      address: 1028
+      type: holding_register
+      datatype: uint16
+      writable: false
+    batch.agg.bin1.level_pct:
+      address: 1029
+      type: holding_register
+      datatype: uint16
+      scale: 0.1
+      writable: false
+    batch.agg.bin2.level_pct:
+      address: 1030
+      type: holding_register
+      datatype: uint16
+      scale: 0.1
+      writable: false
+    batch.mix.mixer1.current_a:
+      address: 1031
+      type: holding_register
+      datatype: uint16
+      scale: 0.1
+      writable: false
+    batch.agg.contamination_pct:
+      address: 1032
+      type: holding_register
+      datatype: uint16
+      scale: 0.1
+      writable: false
+    batch.plant.fault_code:
+      address: 1034
+      type: holding_register
+      datatype: uint16
+      writable: false
+    batch.plant.auto.step:
+      address: 1035
+      type: holding_register
+      datatype: uint16
+      writable: false
+    batch.plant.auto.cycle_count:
+      address: 1037
+      type: holding_register
+      datatype: uint16
+      writable: false
+    batch.plant.recipe.agg_target_kg:
+      address: 1038
+      type: holding_register
+      datatype: uint16
+      writable: true
+      min: 100.0
+      max: 1000.0
+    batch.plant.control_mode:
+      address: 1043
+      type: holding_register
+      datatype: uint16
+      writable: true
+      min: 0.0
+      max: 2.0

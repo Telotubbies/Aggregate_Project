@@ -1,0 +1,10 @@
+services:
+  openplc:
+    image: openplc/openplc_v3:latest
+    container_name: aggregate-openplc
+    ports:
+      - "8080:8080"   # OpenPLC Web UI (login: openplc / openplc)
+      - "502:502"     # Modbus TCP Server
+    volumes:
+      - ./openplc:/workdir/custom_programs:ro
+    restart: unless-stopped

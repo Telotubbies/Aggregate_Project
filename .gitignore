@@ -28,3 +28,10 @@ implement/data/
 implement/research/data/
 implement/research/outputs/05_hard_negative_mining/cache/
 implement/research/outputs/04_holdout/tmp_std.jpg
+
+# plc_sim: large regenerable media & 3D binary artifacts (keep code, configs, CSVs, PNG figures, reports)
+plc_sim/assets/*.mp4
+plc_sim/assets/*.ttt
+plc_sim/assets/cad/*.obj
+plc_sim/results/*.mp4
+plc_sim/results/*.glb
